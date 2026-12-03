@@ -1,0 +1,19 @@
+npn,first_name,last_name,state,plan_type,plan_year,appointment_status,effective_date
+10482231,Maria,Lopez,MI,MAPD,2026,Active,2025-10-01
+10482231,Maria,Lopez,MI,PDP,2026,Active,2025-10-01
+20391847,James,Carter,OH,MAPD,2026,Terminated,2025-09-15
+30918274,Priya,Shah,MI,MA,2026,Active,2025-11-01
+41827364,Daniel,Brooks,IN,Medigap,2026,Active,2025-08-20
+52736481,Aisha,Reed,MI,DSNP,2026,Active,2025-10-12
+63847192,Kevin,Nguyen,OH,PDP,2026,Active,2025-07-30
+74958203,Laura,Bennett,MI,MAPD,2026,Active,2025-10-05
+"  96170425 ",Grace,Kim,MI,PDP,2026,Active,2025-10-20
+11223344,Tom,Alvarez,MI,MAPD,2026,Active,2025-11-15
+5566778A,Nina,Patel,OH,PDP,2026,Active,2025-11-18
+22334455,,Morgan,MI,MAPD,2026,Active,2025-11-20
+33445566,Chris,Evans,XX,MAPD,2026,Active,2025-11-21
+44556677,Dana,White,MI,Dental,2026,Active,2025-11-22
+55667788,Eli,Turner,MI,MAPD,1926,Active,2025-11-23
+66778899,Fay,Chen,MI,PDP,2026,Yes,2025-11-24
+77889900,Gus,Ward,MI,MA,2026,Active,11/25/2025
+63847192,Kevin,Nguyen,OH,PDP,2026,Active,2025-07-30
